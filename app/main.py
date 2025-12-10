@@ -25,7 +25,7 @@ def replace_chars(text: str, replacements: dict) -> str:
             result += ch
     return result
 
-@app.post("/sanitize")
+@app.post("/charreplacement")
 def sanitize_endpoint():
     data = request.get_json(silent=True) or {}
     text = data.get("text", "")
